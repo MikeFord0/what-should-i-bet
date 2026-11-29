@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Under 39.5 points",
+      "confidence": "low",
+      "date": "2026-11-29",
+      "event": "Las Vegas Raiders at Cleveland Browns",
+      "odds": "-110",
+      "reasoning": "Forecasts call for rain at about 99% all night, with wind building to 21 mph and gusts up to 30 mph. That hurts passing and long field goals. The Raiders start rookie QB Fernando Mendoza, who has been sacked 11 times in two starts, and they have three defensive tackles out. Cleveland can win a low-scoring game without scoring much. The market has already dropped the total from 41.5 to between 38.5 and 39.5, so much of the weather edge is priced in. The odds are my approximation of standard juice (the 39.5 at FanDuel/DraftKings was the only number I confirmed), so check the price before betting. Deshaun Watson's recent 300-yard games and a possible Brock Bowers return could push the total over.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NFL",
+      "start_time": "8:20 PM ET"
+    },
+    {
       "bet": "Michigan +10.5",
       "confidence": "low",
       "date": "2026-11-28",
       "event": "Michigan at Ohio State",
+      "final_score": "Ohio State 45, Michigan 0",
       "odds": "-114",
       "reasoning": "The total is only about 37.5, so a 10.5-point spread is a lot of points to lay. Michigan's recent games have been low-scoring and close (17-10, 21-18, 6-13 in OT, 6-15), which usually keeps the underdog in range. QB Bryce Underwood is off the final injury report, and Ohio State has 10 players out plus two cornerbacks who are game-time decisions. Rivalry games are volatile, and Ohio State can still win by two scores. A dog getting double digits in a rivalry game is the best price I see today, but it is not a sure thing.",
-      "result": "pending",
+      "result": "loss",
       "sources": [],
       "sport": "College Football (NCAAF)",
       "start_time": "12:00 PM ET"
@@ -457,8 +470,8 @@
   ],
   "record": {
     "all_time": {
-      "losses": 20,
-      "profit": -81.26,
+      "losses": 21,
+      "profit": -91.26,
       "pushes": 1,
       "wins": 13
     },
