@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Charlotte Hornets +12.5",
+      "confidence": "low",
+      "date": "2026-12-02",
+      "event": "Charlotte Hornets at Boston Celtics",
+      "odds": "-110",
+      "reasoning": "The market already prices in the Hornets' two injuries, with Dennis Schroder and Kon Knueppel both out with hamstring problems. Even so, 12.5 points is a big spread for a 13-8 Celtics team against a 5-14 team. Boston also has Paul George listed as questionable or resting, and blowouts of this size are hard to cover. The risks are real: Charlotte has lost seven straight road games and is thin in the backcourt, and Boston just won by 24 over Dallas. The -110 price is the standard juice, not a confirmed quote, because I only found the spread from the sources I searched. Shop around for +13 if you can.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NBA",
+      "start_time": "7:30 PM ET"
+    },
+    {
       "bet": "Panthers +3",
       "confidence": "low",
       "date": "2026-11-30",
       "event": "Carolina Panthers at Tampa Bay Buccaneers",
+      "final_score": "Panthers 38, Buccaneers 20",
       "odds": "+100",
       "reasoning": "Getting +3 at even money is a fair price on a divisional game that could be decided by a field goal. Bryce Young practiced fully, and Tetairoa McMillan was upgraded to limited. Tampa Bay is missing three defensive backs, and Carolina has been winning close games. The risks are real: Tampa beat Carolina 43-13 in the first meeting, and Carolina's linebackers are banged up. I couldn't confirm kickoff time or final inactives from the sources, so treat this as a small lean, not a strong play.",
-      "result": "pending",
+      "result": "win",
       "sources": [],
       "sport": "NFL",
       "start_time": "8:15 PM ET"
@@ -484,15 +497,15 @@
   "record": {
     "all_time": {
       "losses": 21,
-      "profit": -82.17,
+      "profit": -72.17,
       "pushes": 1,
-      "wins": 14
+      "wins": 15
     },
     "last_10": {
-      "losses": 6,
-      "profit": -23.93,
+      "losses": 5,
+      "profit": -3.93,
       "pushes": 0,
-      "wins": 4
+      "wins": 5
     },
     "stake": 10.0
   }
