@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Under 42.5 points",
+      "confidence": "low",
+      "date": "2026-12-03",
+      "event": "Kansas City Chiefs at Los Angeles Rams",
+      "odds": "-102",
+      "reasoning": "Both defenses are strong. The Rams have held their last five opponents to 13 points or fewer, and their receiving group is thin with Nacua on injured reserve, so they lean on the run game, which burns clock. The Chiefs are missing starting right guard Trey Smith and another offensive lineman, which should hurt their passing efficiency. They also scored just 10 points in their last game. The market has already pushed this total down from 47.5 to 42.5, so some of the value is gone, and one turnover or short-field score could swing a low-scoring game. Treat this as a small edge, not a lock.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NFL",
+      "start_time": "8:15 PM ET (5:15 PM PT)"
+    },
+    {
       "bet": "Charlotte Hornets +12.5",
       "confidence": "low",
       "date": "2026-12-02",
       "event": "Charlotte Hornets at Boston Celtics",
+      "final_score": "Celtics 105, Hornets 99",
       "odds": "-110",
       "reasoning": "The market already prices in the Hornets' two injuries, with Dennis Schroder and Kon Knueppel both out with hamstring problems. Even so, 12.5 points is a big spread for a 13-8 Celtics team against a 5-14 team. Boston also has Paul George listed as questionable or resting, and blowouts of this size are hard to cover. The risks are real: Charlotte has lost seven straight road games and is thin in the backcourt, and Boston just won by 24 over Dallas. The -110 price is the standard juice, not a confirmed quote, because I only found the spread from the sources I searched. Shop around for +13 if you can.",
-      "result": "pending",
+      "result": "win",
       "sources": [],
       "sport": "NBA",
       "start_time": "7:30 PM ET"
@@ -497,15 +510,15 @@
   "record": {
     "all_time": {
       "losses": 21,
-      "profit": -72.17,
+      "profit": -63.08,
       "pushes": 1,
-      "wins": 15
+      "wins": 16
     },
     "last_10": {
-      "losses": 5,
-      "profit": -3.93,
+      "losses": 4,
+      "profit": 15.16,
       "pushes": 0,
-      "wins": 5
+      "wins": 6
     },
     "stake": 10.0
   }
