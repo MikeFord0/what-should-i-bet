@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Under 224.5 points",
+      "confidence": "low",
+      "date": "2026-12-04",
+      "event": "San Antonio Spurs at Dallas Mavericks",
+      "odds": "-106",
+      "reasoning": "The Spurs have one of the league's best defenses, anchored by Wembanyama. Dallas is thin in the backcourt and has lost two straight, including a 104-96 game. The total of about 223.5 to 224.5 is already low, so the edge is small. Wembanyama and Fox are both healthy, which helps the Spurs' defense. The risk is a hot shooting night in a single-elimination game, or a late foul-fest in a close finish. Treat this as a small lean, not a strong play.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NBA (NBA Cup Quarterfinal)",
+      "start_time": "9:30 PM ET"
+    },
+    {
       "bet": "Under 42.5 points",
       "confidence": "low",
       "date": "2026-12-03",
       "event": "Kansas City Chiefs at Los Angeles Rams",
+      "final_score": "Chiefs 17, Rams 10",
       "odds": "-102",
       "reasoning": "Both defenses are strong. The Rams have held their last five opponents to 13 points or fewer, and their receiving group is thin with Nacua on injured reserve, so they lean on the run game, which burns clock. The Chiefs are missing starting right guard Trey Smith and another offensive lineman, which should hurt their passing efficiency. They also scored just 10 points in their last game. The market has already pushed this total down from 47.5 to 42.5, so some of the value is gone, and one turnover or short-field score could swing a low-scoring game. Treat this as a small edge, not a lock.",
-      "result": "pending",
+      "result": "win",
       "sources": [],
       "sport": "NFL",
       "start_time": "8:15 PM ET (5:15 PM PT)"
@@ -510,13 +523,13 @@
   "record": {
     "all_time": {
       "losses": 21,
-      "profit": -63.08,
+      "profit": -53.28,
       "pushes": 1,
-      "wins": 16
+      "wins": 17
     },
     "last_10": {
       "losses": 4,
-      "profit": 15.16,
+      "profit": 16.19,
       "pushes": 0,
       "wins": 6
     },
