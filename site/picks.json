@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Detroit Pistons +4.5",
+      "confidence": "low",
+      "date": "2026-12-05",
+      "event": "Boston Celtics at Detroit Pistons",
+      "odds": "-108",
+      "reasoning": "Detroit is without Cade Cunningham, Jalen Duren and Taurean Prince. Even so, the Pistons have won four of their last five and have beaten Boston in the last two meetings. Boston's win over Charlotte was narrow and unconvincing, and Tatum has been cold from three, shooting 4-for-27 over his last four games. The line is a bit high for a defensive team playing at home, and I'd take the points over the moneyline. Boston is still the better-rested, healthier team, and Detroit's offense could struggle without Cunningham. Lines vary by book, from +3.5 to +5.5, so shop for the best number.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NBA (NBA Cup quarterfinal)",
+      "start_time": "7:30 PM ET"
+    },
+    {
       "bet": "Under 224.5 points",
       "confidence": "low",
       "date": "2026-12-04",
       "event": "San Antonio Spurs at Dallas Mavericks",
+      "final_score": "Spurs 129, Mavericks 122",
       "odds": "-106",
       "reasoning": "The Spurs have one of the league's best defenses, anchored by Wembanyama. Dallas is thin in the backcourt and has lost two straight, including a 104-96 game. The total of about 223.5 to 224.5 is already low, so the edge is small. Wembanyama and Fox are both healthy, which helps the Spurs' defense. The risk is a hot shooting night in a single-elimination game, or a late foul-fest in a close finish. Treat this as a small lean, not a strong play.",
-      "result": "pending",
+      "result": "loss",
       "sources": [],
       "sport": "NBA (NBA Cup Quarterfinal)",
       "start_time": "9:30 PM ET"
@@ -522,16 +535,16 @@
   ],
   "record": {
     "all_time": {
-      "losses": 21,
-      "profit": -53.28,
+      "losses": 22,
+      "profit": -63.28,
       "pushes": 1,
       "wins": 17
     },
     "last_10": {
-      "losses": 4,
-      "profit": 16.19,
+      "losses": 5,
+      "profit": -3.61,
       "pushes": 0,
-      "wins": 6
+      "wins": 5
     },
     "stake": 10.0
   }
