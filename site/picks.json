@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Bills -8.5",
+      "confidence": "low",
+      "date": "2026-12-06",
+      "event": "Buffalo Bills at New England Patriots",
+      "odds": "-110",
+      "reasoning": "Buffalo (10-1, 8-2-1 ATS) has allowed fewer than 13 points in five straight games. It faces a Patriots team starting backup QB Tommy DeVito with Drake Maye (fibula), Christian Barmore and Carlton Davis out, plus several offensive linemen questionable. ESPN's FPI projects Buffalo to win by about 9.3, which is slightly better than this number. The line has already moved from -9.5 to -8.5, so the edge is thin. DeVito also put up 35 points last week, and New England beat Buffalo in Week 4, so a back-door cover is possible. I would only take this at -8.5 or shorter.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NFL",
+      "start_time": "4:25 PM ET"
+    },
+    {
       "bet": "Detroit Pistons +4.5",
       "confidence": "low",
       "date": "2026-12-05",
       "event": "Boston Celtics at Detroit Pistons",
+      "final_score": "Celtics 117, Pistons 103",
       "odds": "-108",
       "reasoning": "Detroit is without Cade Cunningham, Jalen Duren and Taurean Prince. Even so, the Pistons have won four of their last five and have beaten Boston in the last two meetings. Boston's win over Charlotte was narrow and unconvincing, and Tatum has been cold from three, shooting 4-for-27 over his last four games. The line is a bit high for a defensive team playing at home, and I'd take the points over the moneyline. Boston is still the better-rested, healthier team, and Detroit's offense could struggle without Cunningham. Lines vary by book, from +3.5 to +5.5, so shop for the best number.",
-      "result": "pending",
+      "result": "loss",
       "sources": [],
       "sport": "NBA (NBA Cup quarterfinal)",
       "start_time": "7:30 PM ET"
@@ -535,8 +548,8 @@
   ],
   "record": {
     "all_time": {
-      "losses": 22,
-      "profit": -63.28,
+      "losses": 23,
+      "profit": -73.28,
       "pushes": 1,
       "wins": 17
     },
