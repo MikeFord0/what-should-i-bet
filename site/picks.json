@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Cowboys +6.5",
+      "confidence": "low",
+      "date": "2026-12-07",
+      "event": "Dallas Cowboys at Seattle Seahawks",
+      "odds": "-120",
+      "reasoning": "Dallas has the league's top-ranked scoring offense by DVOA, and a touchdown-plus is a lot to lay against it. Seattle has been 8-8-2 against the spread over its last 18 games as a favorite. The Cowboys have also covered in 7 of their 10 games as an underdog since the start of 2025. Seattle's defense is elite, and Dallas is missing TE Jake Ferguson and WR KaVontae Turpin, with RG Tyler Booker questionable. Seattle also has several injuries of its own, including RT Abraham Lucas, DE Jarran Reed and RB Jadarian Price. The edge is small, and the -120 price takes some of it away, so this is a modest-value play rather than a strong one. The odds come from a single source and may differ elsewhere.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NFL",
+      "start_time": "8:15 PM ET (5:15 PM PT)"
+    },
+    {
       "bet": "Bills -8.5",
       "confidence": "low",
       "date": "2026-12-06",
       "event": "Buffalo Bills at New England Patriots",
+      "final_score": "Patriots 26, Bills 24",
       "odds": "-110",
       "reasoning": "Buffalo (10-1, 8-2-1 ATS) has allowed fewer than 13 points in five straight games. It faces a Patriots team starting backup QB Tommy DeVito with Drake Maye (fibula), Christian Barmore and Carlton Davis out, plus several offensive linemen questionable. ESPN's FPI projects Buffalo to win by about 9.3, which is slightly better than this number. The line has already moved from -9.5 to -8.5, so the edge is thin. DeVito also put up 35 points last week, and New England beat Buffalo in Week 4, so a back-door cover is possible. I would only take this at -8.5 or shorter.",
-      "result": "pending",
+      "result": "loss",
       "sources": [],
       "sport": "NFL",
       "start_time": "4:25 PM ET"
@@ -548,8 +561,8 @@
   ],
   "record": {
     "all_time": {
-      "losses": 23,
-      "profit": -73.28,
+      "losses": 24,
+      "profit": -83.28,
       "pushes": 1,
       "wins": 17
     },
