@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Atlanta Hawks +5.5",
+      "confidence": "low",
+      "date": "2026-12-08",
+      "event": "Boston Celtics at Atlanta Hawks",
+      "odds": "-110",
+      "reasoning": "The Hawks are missing Lu Dort (shoulder), CJ McCollum and three others, while the Celtics have a clean injury report. The market has already adjusted: some books opened Boston around -3.5 and it now sits at -5.5. About 96% of the spread handle is on Boston, so this looks like a possible overreaction. Atlanta is at home, and a one-game knockout in a roughly 214-217 total tends to stay close. I'm taking the points, but the injuries are real, so this is a small-edge play and Boston winning by 6 or more is very possible.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NBA (NBA Cup semifinal)",
+      "start_time": "7:00 PM ET"
+    },
+    {
       "bet": "Cowboys +6.5",
       "confidence": "low",
       "date": "2026-12-07",
       "event": "Dallas Cowboys at Seattle Seahawks",
+      "final_score": "Seahawks 36, Cowboys 10",
       "odds": "-120",
       "reasoning": "Dallas has the league's top-ranked scoring offense by DVOA, and a touchdown-plus is a lot to lay against it. Seattle has been 8-8-2 against the spread over its last 18 games as a favorite. The Cowboys have also covered in 7 of their 10 games as an underdog since the start of 2025. Seattle's defense is elite, and Dallas is missing TE Jake Ferguson and WR KaVontae Turpin, with RG Tyler Booker questionable. Seattle also has several injuries of its own, including RT Abraham Lucas, DE Jarran Reed and RB Jadarian Price. The edge is small, and the -120 price takes some of it away, so this is a modest-value play rather than a strong one. The odds come from a single source and may differ elsewhere.",
-      "result": "pending",
+      "result": "loss",
       "sources": [],
       "sport": "NFL",
       "start_time": "8:15 PM ET (5:15 PM PT)"
@@ -561,8 +574,8 @@
   ],
   "record": {
     "all_time": {
-      "losses": 24,
-      "profit": -83.28,
+      "losses": 25,
+      "profit": -93.28,
       "pushes": 1,
       "wins": 17
     },
