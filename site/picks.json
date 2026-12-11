@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Patriots +4.5",
+      "confidence": "low",
+      "date": "2026-12-10",
+      "event": "Minnesota Vikings at New England Patriots",
+      "odds": "-105",
+      "reasoning": "The Vikings are 9-3, but they're a road favorite of more than 4 points in a game with a 39.5-point total. Those games tend to be close and low-scoring, and a short total makes the 4.5 points worth more. Minnesota will be missing its top pass rusher, Andrew Van Ginkel, who is out for the season. New England's other starters are healthy, and backup QB Tommy DeVito is 2-0 as the starter. The main risk is that DeVito and the Patriots' offense stall against a strong Vikings defense. The Vikings also have Kirk Cousins at QB and Justin Jefferson at WR. This is a small edge and not a sure thing.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NFL",
+      "start_time": "8:15 PM ET"
+    },
+    {
       "bet": "New Jersey Devils -1.5 (puck line)",
       "confidence": "low",
       "date": "2026-12-09",
       "event": "Detroit Red Wings at New Jersey Devils",
+      "final_score": "New Jersey Devils 7, Detroit Red Wings 1",
       "odds": "+118",
       "reasoning": "The Devils are 23-8-0 and 13-3-0 at home, with Connor Hellebuyck likely in goal. Detroit is 10-16-3 and missing several players, including Rasmussen and Appleton. New Jersey is a roughly -220 moneyline favorite, so the +1.5 goals price pays close to plus money for a team that has been scoring a lot. The risks are real. The Devils are missing forwards Cody Glass and Evan Rodrigues and are using call-ups, including a debut. Detroit's likely starter, Daniil Tarasov, has a .921 save percentage, and plenty of NHL favorites win by only one goal. Public money is heavily on New Jersey, so the price may be shaded and this is a small-edge play. Odds are from the lines I found, which ranged from +114 to +125, and starting goalies weren't confirmed.",
-      "result": "pending",
+      "result": "win",
       "sources": [],
       "sport": "NHL",
       "start_time": "7:00 PM ET"
@@ -588,13 +601,13 @@
   "record": {
     "all_time": {
       "losses": 25,
-      "profit": -93.28,
+      "profit": -81.48,
       "pushes": 1,
-      "wins": 17
+      "wins": 18
     },
     "last_10": {
       "losses": 5,
-      "profit": -3.61,
+      "profit": -0.21,
       "pushes": 0,
       "wins": 5
     },
