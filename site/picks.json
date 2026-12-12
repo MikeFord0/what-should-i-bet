@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Miami Heat -2.5",
+      "confidence": "low",
+      "date": "2026-12-12",
+      "event": "New York Knicks at Miami Heat",
+      "odds": "-110",
+      "reasoning": "Miami is 15-8 and has won 8 of its last 10. It beat Cleveland 139-89 on Thursday, and Giannis Antetokounmpo is available despite toe soreness. The Knicks are missing guards Jordan Clarkson and Miles McBride, and OG Anunoby is questionable with a hamstring strain. New York has also covered only once in its last seven games. The -110 price is an estimate, because the lines I found were Heat -2.5 with a moneyline around -130 to -144, and the spread juice varies by book. It's a small edge on a close game, and Miami's short rest and a possible Giannis setback are real risks.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NBA",
+      "start_time": "8:30 PM ET"
+    },
+    {
       "bet": "Under 214.5 points",
       "confidence": "low",
       "date": "2026-12-11",
       "event": "San Antonio Spurs vs Boston Celtics (NBA Cup Final, neutral site in Indianapolis)",
+      "final_score": "Celtics 94, Spurs 84",
       "odds": "-112",
       "reasoning": "Public money is lopsided on the Over (about 87% of bets and 97% of handle). The injury news points the other way. Wembanyama (knee) and Harper (ankle) are both questionable, and Keldon Johnson, Tobias Harris and Luke Kornet are out. That likely means a thinner Spurs offense, or a Wembanyama-anchored defense if he plays, and a one-game final should tighten up. I prefer the Under to the side because Wembanyama's status makes the spread hard to price. The risk is the Celtics' three-point shooting and offensive rebounding, plus a possible shootout if both teams are healthy. That's why confidence is low.",
-      "result": "pending",
+      "result": "win",
       "sources": [],
       "sport": "NBA",
       "start_time": "8:00 PM ET"
@@ -614,13 +627,13 @@
   "record": {
     "all_time": {
       "losses": 26,
-      "profit": -81.95,
+      "profit": -73.03,
       "pushes": 1,
-      "wins": 19
+      "wins": 20
     },
     "last_10": {
       "losses": 5,
-      "profit": 0.22,
+      "profit": -0.85,
       "pushes": 0,
       "wins": 5
     },
