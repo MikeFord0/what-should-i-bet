@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Under 214.5 points",
+      "confidence": "low",
+      "date": "2026-12-11",
+      "event": "San Antonio Spurs vs Boston Celtics (NBA Cup Final, neutral site in Indianapolis)",
+      "odds": "-112",
+      "reasoning": "Public money is lopsided on the Over (about 87% of bets and 97% of handle). The injury news points the other way. Wembanyama (knee) and Harper (ankle) are both questionable, and Keldon Johnson, Tobias Harris and Luke Kornet are out. That likely means a thinner Spurs offense, or a Wembanyama-anchored defense if he plays, and a one-game final should tighten up. I prefer the Under to the side because Wembanyama's status makes the spread hard to price. The risk is the Celtics' three-point shooting and offensive rebounding, plus a possible shootout if both teams are healthy. That's why confidence is low.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NBA",
+      "start_time": "8:00 PM ET"
+    },
+    {
       "bet": "Patriots +4.5",
       "confidence": "low",
       "date": "2026-12-10",
       "event": "Minnesota Vikings at New England Patriots",
+      "final_score": "Vikings 10, Patriots 9",
       "odds": "-105",
       "reasoning": "The Vikings are 9-3, but they're a road favorite of more than 4 points in a game with a 39.5-point total. Those games tend to be close and low-scoring, and a short total makes the 4.5 points worth more. Minnesota will be missing its top pass rusher, Andrew Van Ginkel, who is out for the season. New England's other starters are healthy, and backup QB Tommy DeVito is 2-0 as the starter. The main risk is that DeVito and the Patriots' offense stall against a strong Vikings defense. The Vikings also have Kirk Cousins at QB and Justin Jefferson at WR. This is a small edge and not a sure thing.",
-      "result": "pending",
+      "result": "win",
       "sources": [],
       "sport": "NFL",
       "start_time": "8:15 PM ET"
@@ -30,10 +43,10 @@
       "confidence": "low",
       "date": "2026-12-08",
       "event": "Boston Celtics at Atlanta Hawks",
-      "final_score": "Unverified: search tool unavailable, so the Celtics vs Hawks final score could not be confirmed",
+      "final_score": "Celtics 111, Hawks 97",
       "odds": "-110",
       "reasoning": "The Hawks are missing Lu Dort (shoulder), CJ McCollum and three others, while the Celtics have a clean injury report. The market has already adjusted: some books opened Boston around -3.5 and it now sits at -5.5. About 96% of the spread handle is on Boston, so this looks like a possible overreaction. Atlanta is at home, and a one-game knockout in a roughly 214-217 total tends to stay close. I'm taking the points, but the injuries are real, so this is a small-edge play and Boston winning by 6 or more is very possible.",
-      "result": "pending",
+      "result": "loss",
       "sources": [],
       "sport": "NBA (NBA Cup semifinal)",
       "start_time": "7:00 PM ET"
@@ -600,14 +613,14 @@
   ],
   "record": {
     "all_time": {
-      "losses": 25,
-      "profit": -81.48,
+      "losses": 26,
+      "profit": -81.95,
       "pushes": 1,
-      "wins": 18
+      "wins": 19
     },
     "last_10": {
       "losses": 5,
-      "profit": -0.21,
+      "profit": 0.22,
       "pushes": 0,
       "wins": 5
     },
