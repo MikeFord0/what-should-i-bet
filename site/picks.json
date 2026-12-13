@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Giants +7.5",
+      "confidence": "low",
+      "date": "2026-12-13",
+      "event": "New York Giants at Seattle Seahawks",
+      "odds": "-110",
+      "reasoning": "A low-scoring game is likely. Totals are around 40, and Seattle has an 83% chance of rain at kickoff, which favors the underdog and a close finish. Seattle also has injuries on the offensive line and at defensive end, and Sam Darnold's turnover problems could keep the Giants in it. Cam Skattebo and Abdul Carter are expected back for New York. The risk is that Jaxson Dart is on injured reserve, so the Giants' offense could stall against a stronger team. Some books list Seattle at -9.5, so check the line, and the -110 price is approximate. Treat this as a small edge, not a sure thing.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NFL",
+      "start_time": "4:25 PM ET (1:25 PM PT)"
+    },
+    {
       "bet": "Miami Heat -2.5",
       "confidence": "low",
       "date": "2026-12-12",
       "event": "New York Knicks at Miami Heat",
+      "final_score": "Miami Heat 104, New York Knicks 98",
       "odds": "-110",
       "reasoning": "Miami is 15-8 and has won 8 of its last 10. It beat Cleveland 139-89 on Thursday, and Giannis Antetokounmpo is available despite toe soreness. The Knicks are missing guards Jordan Clarkson and Miles McBride, and OG Anunoby is questionable with a hamstring strain. New York has also covered only once in its last seven games. The -110 price is an estimate, because the lines I found were Heat -2.5 with a moneyline around -130 to -144, and the spread juice varies by book. It's a small edge on a close game, and Miami's short rest and a possible Giannis setback are real risks.",
-      "result": "pending",
+      "result": "win",
       "sources": [],
       "sport": "NBA",
       "start_time": "8:30 PM ET"
@@ -627,9 +640,9 @@
   "record": {
     "all_time": {
       "losses": 26,
-      "profit": -73.03,
+      "profit": -63.93,
       "pushes": 1,
-      "wins": 20
+      "wins": 21
     },
     "last_10": {
       "losses": 5,
