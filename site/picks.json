@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Pelicans +6.5",
+      "confidence": "low",
+      "date": "2026-12-14",
+      "event": "New Orleans Pelicans at Los Angeles Lakers",
+      "odds": "-110",
+      "reasoning": "Luka Doncic is out again with a calf contusion. That removes the Lakers' 35.9-point scorer and makes a 6.5-point spread look a little too big. New Orleans is on the second night of a back-to-back, but it spread its minutes well, and Michael Porter Jr. scored 28 in his debut. A model I found rates +6.5 as a roughly 5% edge. Some books have already moved to +7.5, which supports the read, so shop for the best number. Confidence is low: the Lakers are 18-6 and rested, the Pelicans are 8-18, and Mathurin and Matkovic are out.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NBA",
+      "start_time": "10:00 PM ET (7:00 PM PT)"
+    },
+    {
       "bet": "Giants +7.5",
       "confidence": "low",
       "date": "2026-12-13",
       "event": "New York Giants at Seattle Seahawks",
+      "final_score": "Seahawks 38, Giants 10",
       "odds": "-110",
       "reasoning": "A low-scoring game is likely. Totals are around 40, and Seattle has an 83% chance of rain at kickoff, which favors the underdog and a close finish. Seattle also has injuries on the offensive line and at defensive end, and Sam Darnold's turnover problems could keep the Giants in it. Cam Skattebo and Abdul Carter are expected back for New York. The risk is that Jaxson Dart is on injured reserve, so the Giants' offense could stall against a stronger team. Some books list Seattle at -9.5, so check the line, and the -110 price is approximate. Treat this as a small edge, not a sure thing.",
-      "result": "pending",
+      "result": "loss",
       "sources": [],
       "sport": "NFL",
       "start_time": "4:25 PM ET (1:25 PM PT)"
@@ -639,16 +652,16 @@
   ],
   "record": {
     "all_time": {
-      "losses": 26,
-      "profit": -63.93,
+      "losses": 27,
+      "profit": -73.93,
       "pushes": 1,
       "wins": 21
     },
     "last_10": {
-      "losses": 5,
-      "profit": -0.85,
+      "losses": 6,
+      "profit": -20.66,
       "pushes": 0,
-      "wins": 5
+      "wins": 4
     },
     "stake": 10.0
   }
