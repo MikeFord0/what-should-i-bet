@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Lakers +2.5",
+      "confidence": "low",
+      "date": "2026-12-16",
+      "event": "Los Angeles Lakers at Minnesota Timberwolves",
+      "odds": "-110",
+      "reasoning": "Minnesota is a 2.5-point favorite, and the Lakers are 19-6, so that looks like a small number. The Wolves are without Anthony Edwards and Donte DiVincenzo, and Shannon, Beringer and Clark are all day-to-day. The Lakers are 10-3 against the spread on the road and 3-1 without Luka Doncic this season. Doncic (calf) is questionable after missing two games, and the Lakers play at Minnesota again on Dec. 18. If he sits, the line could move and this gets less attractive. The -110 price is an estimate, because the source listed the spread but not the juice, so check it before betting. Confirm Doncic's status before tip-off.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NBA",
+      "start_time": "9:30 PM ET (8:30 PM CT local, 6:30 PM PT)"
+    },
+    {
       "bet": "Portland Trail Blazers +1.5",
       "confidence": "low",
       "date": "2026-12-15",
       "event": "Denver Nuggets at Portland Trail Blazers",
+      "final_score": "Nuggets 120, Trail Blazers 111",
       "odds": "-107",
       "reasoning": "Portland is at home and is a slight underdog against a Denver team that's 13-10. The Blazers have a top-10 defense and rebound well, and numberFire gives them about a 55% chance to win, so +1.5 looks like a bit of value. The risks are real: Portland has lost three straight, Jrue Holiday and Shaedon Sharpe are out, and Damian Lillard is doubtful. Toumani Camara is also questionable. Denver is relatively healthy and has Jokic, so check the final injury news before tip-off. This is a close-to-coin-flip game, so treat it as a small edge and not a strong lean.",
-      "result": "pending",
+      "result": "loss",
       "sources": [],
       "sport": "NBA",
       "start_time": "11:00 PM ET (8:00 PM PT)"
@@ -665,8 +678,8 @@
   ],
   "record": {
     "all_time": {
-      "losses": 28,
-      "profit": -83.93,
+      "losses": 29,
+      "profit": -93.93,
       "pushes": 1,
       "wins": 21
     },
