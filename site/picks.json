@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Portland Trail Blazers +1.5",
+      "confidence": "low",
+      "date": "2026-12-15",
+      "event": "Denver Nuggets at Portland Trail Blazers",
+      "odds": "-107",
+      "reasoning": "Portland is at home and is a slight underdog against a Denver team that's 13-10. The Blazers have a top-10 defense and rebound well, and numberFire gives them about a 55% chance to win, so +1.5 looks like a bit of value. The risks are real: Portland has lost three straight, Jrue Holiday and Shaedon Sharpe are out, and Damian Lillard is doubtful. Toumani Camara is also questionable. Denver is relatively healthy and has Jokic, so check the final injury news before tip-off. This is a close-to-coin-flip game, so treat it as a small edge and not a strong lean.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NBA",
+      "start_time": "11:00 PM ET (8:00 PM PT)"
+    },
+    {
       "bet": "Pelicans +6.5",
       "confidence": "low",
       "date": "2026-12-14",
       "event": "New Orleans Pelicans at Los Angeles Lakers",
+      "final_score": "Lakers 111, Pelicans 103",
       "odds": "-110",
       "reasoning": "Luka Doncic is out again with a calf contusion. That removes the Lakers' 35.9-point scorer and makes a 6.5-point spread look a little too big. New Orleans is on the second night of a back-to-back, but it spread its minutes well, and Michael Porter Jr. scored 28 in his debut. A model I found rates +6.5 as a roughly 5% edge. Some books have already moved to +7.5, which supports the read, so shop for the best number. Confidence is low: the Lakers are 18-6 and rested, the Pelicans are 8-18, and Mathurin and Matkovic are out.",
-      "result": "pending",
+      "result": "loss",
       "sources": [],
       "sport": "NBA",
       "start_time": "10:00 PM ET (7:00 PM PT)"
@@ -652,8 +665,8 @@
   ],
   "record": {
     "all_time": {
-      "losses": 27,
-      "profit": -73.93,
+      "losses": 28,
+      "profit": -83.93,
       "pushes": 1,
       "wins": 21
     },
