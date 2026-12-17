@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Denver Nuggets -7.5 (shop around, and don't take it worse than -8)",
+      "confidence": "low",
+      "date": "2026-12-17",
+      "event": "Atlanta Hawks at Denver Nuggets",
+      "odds": "-110",
+      "reasoning": "Denver is almost fully healthy. Jokic has no injury designation, and Spencer Jones is the only Nuggets player listed out. Atlanta is without Jalen Johnson, CJ McCollum and several frontcourt players, and Jokic had 40 points against them in his last meeting. Odds sources disagree. FanDuel shows Denver -7.5 with a -235 moneyline, but one tracker shows the spread at about -4.5. The -110 price is my estimate, since no source listed it for the spread. A big spread is a lot to lay, and Jokic was ejected late on Tuesday with no league action announced yet, so check his status before tip-off. This is a modest lean, not a strong edge.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NBA",
+      "start_time": "9:00 PM ET (7:00 PM MT)"
+    },
+    {
       "bet": "Lakers +2.5",
       "confidence": "low",
       "date": "2026-12-16",
       "event": "Los Angeles Lakers at Minnesota Timberwolves",
+      "final_score": "Lakers 121, Timberwolves 118",
       "odds": "-110",
       "reasoning": "Minnesota is a 2.5-point favorite, and the Lakers are 19-6, so that looks like a small number. The Wolves are without Anthony Edwards and Donte DiVincenzo, and Shannon, Beringer and Clark are all day-to-day. The Lakers are 10-3 against the spread on the road and 3-1 without Luka Doncic this season. Doncic (calf) is questionable after missing two games, and the Lakers play at Minnesota again on Dec. 18. If he sits, the line could move and this gets less attractive. The -110 price is an estimate, because the source listed the spread but not the juice, so check it before betting. Confirm Doncic's status before tip-off.",
-      "result": "pending",
+      "result": "win",
       "sources": [],
       "sport": "NBA",
       "start_time": "9:30 PM ET (8:30 PM CT local, 6:30 PM PT)"
@@ -679,15 +692,15 @@
   "record": {
     "all_time": {
       "losses": 29,
-      "profit": -93.93,
+      "profit": -84.84,
       "pushes": 1,
-      "wins": 21
+      "wins": 22
     },
     "last_10": {
-      "losses": 6,
-      "profit": -20.66,
+      "losses": 5,
+      "profit": -1.57,
       "pushes": 0,
-      "wins": 4
+      "wins": 5
     },
     "stake": 10.0
   }
