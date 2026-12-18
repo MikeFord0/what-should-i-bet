@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Wizards +6.5",
+      "confidence": "low",
+      "date": "2026-12-18",
+      "event": "New York Knicks at Washington Wizards",
+      "odds": "-105",
+      "reasoning": "The Wizards are 9-18, but this line looks a little high for a Knicks team that is 5-9 against the spread on the road and 11-15 against the spread overall. New York is also missing Jordan Clarkson and Miles McBride, so its guard depth is thin. Washington has covered 4 of its last 6, and several books list the number at +7.5, so shop for the best line. This is a small edge, not a strong one. Washington is missing Vukcevic and Champagnie, and Ayton's status is uncertain, so the Knicks could still win comfortably.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NBA",
+      "start_time": "7:00 PM ET"
+    },
+    {
       "bet": "Denver Nuggets -7.5 (shop around, and don't take it worse than -8)",
       "confidence": "low",
       "date": "2026-12-17",
       "event": "Atlanta Hawks at Denver Nuggets",
+      "final_score": "Hawks 122, Nuggets 115",
       "odds": "-110",
       "reasoning": "Denver is almost fully healthy. Jokic has no injury designation, and Spencer Jones is the only Nuggets player listed out. Atlanta is without Jalen Johnson, CJ McCollum and several frontcourt players, and Jokic had 40 points against them in his last meeting. Odds sources disagree. FanDuel shows Denver -7.5 with a -235 moneyline, but one tracker shows the spread at about -4.5. The -110 price is my estimate, since no source listed it for the spread. A big spread is a lot to lay, and Jokic was ejected late on Tuesday with no league action announced yet, so check his status before tip-off. This is a modest lean, not a strong edge.",
-      "result": "pending",
+      "result": "loss",
       "sources": [],
       "sport": "NBA",
       "start_time": "9:00 PM ET (7:00 PM MT)"
@@ -691,8 +704,8 @@
   ],
   "record": {
     "all_time": {
-      "losses": 29,
-      "profit": -84.84,
+      "losses": 30,
+      "profit": -94.84,
       "pushes": 1,
       "wins": 22
     },
