@@ -1,10 +1,23 @@
 {
   "picks": [
     {
+      "bet": "Texas Tech +7.5",
+      "confidence": "low",
+      "date": "2026-12-19",
+      "event": "Texas Tech at Miami (FL)",
+      "odds": "-106",
+      "reasoning": "Texas Tech is 11-2 and plays Miami with QB Thomas Castellanos available, after a Lubbock judge's restraining order restored his eligibility on Thursday. Getting more than a touchdown with a high-powered Red Raiders offense and a strong defensive front looks like fair value, and the number is a half-point past the key number of 7. The risk is large: the NCAA has appealed, so Castellanos could be pulled late, and Miami is at home and healthy. Check his status before kickoff and skip the bet if he is ruled out.",
+      "result": "pending",
+      "sources": [],
+      "sport": "College Football (CFP First Round)",
+      "start_time": "7:30 PM ET"
+    },
+    {
       "bet": "Wizards +6.5",
       "confidence": "low",
       "date": "2026-12-18",
       "event": "New York Knicks at Washington Wizards",
+      "final_score": "unverified: web search unavailable",
       "odds": "-105",
       "reasoning": "The Wizards are 9-18, but this line looks a little high for a Knicks team that is 5-9 against the spread on the road and 11-15 against the spread overall. New York is also missing Jordan Clarkson and Miles McBride, so its guard depth is thin. Washington has covered 4 of its last 6, and several books list the number at +7.5, so shop for the best line. This is a small edge, not a strong one. Washington is missing Vukcevic and Champagnie, and Ayton's status is uncertain, so the Knicks could still win comfortably.",
       "result": "pending",
