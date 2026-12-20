@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Lions +4.5",
+      "confidence": "low",
+      "date": "2026-12-20",
+      "event": "Detroit Lions at Minnesota Vikings",
+      "odds": "-110",
+      "reasoning": "Both teams are 10-3 and play in the same division. Minnesota is about a 66% moneyline favorite (-196), which looks a bit high for an even-record matchup, and +4.5 gives a cushion over a field goal. Detroit has real problems: right tackle Blake Miller and RBs Sione Vaki and Isiah Pacheco are out, and seven players in all are ruled out. Offsetting that, Jahmyr Gibbs is expected back from his ankle injury, and Minnesota's only injury concern is TE T.J. Hockenson. The +4.5 price is only at BetRivers, and other books show about +3.5, so shop around. The edge is small and uncertain, and the line could move before kickoff.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NFL",
+      "start_time": "8:20 PM ET"
+    },
+    {
       "bet": "Texas Tech +7.5",
       "confidence": "low",
       "date": "2026-12-19",
       "event": "Texas Tech at Miami (FL)",
+      "final_score": "Miami 35, Texas Tech 33",
       "odds": "-106",
       "reasoning": "Texas Tech is 11-2 and plays Miami with QB Thomas Castellanos available, after a Lubbock judge's restraining order restored his eligibility on Thursday. Getting more than a touchdown with a high-powered Red Raiders offense and a strong defensive front looks like fair value, and the number is a half-point past the key number of 7. The risk is large: the NCAA has appealed, so Castellanos could be pulled late, and Miami is at home and healthy. Check his status before kickoff and skip the bet if he is ruled out.",
-      "result": "pending",
+      "result": "win",
       "sources": [],
       "sport": "College Football (CFP First Round)",
       "start_time": "7:30 PM ET"
@@ -17,7 +30,7 @@
       "confidence": "low",
       "date": "2026-12-18",
       "event": "New York Knicks at Washington Wizards",
-      "final_score": "unverified: web search unavailable",
+      "final_score": "Not verified: web search failed (tool error), so the final score could not be retrieved",
       "odds": "-105",
       "reasoning": "The Wizards are 9-18, but this line looks a little high for a Knicks team that is 5-9 against the spread on the road and 11-15 against the spread overall. New York is also missing Jordan Clarkson and Miles McBride, so its guard depth is thin. Washington has covered 4 of its last 6, and several books list the number at +7.5, so shop for the best line. This is a small edge, not a strong one. Washington is missing Vukcevic and Champagnie, and Ayton's status is uncertain, so the Knicks could still win comfortably.",
       "result": "pending",
@@ -718,15 +731,15 @@
   "record": {
     "all_time": {
       "losses": 30,
-      "profit": -94.84,
+      "profit": -85.41,
       "pushes": 1,
-      "wins": 22
+      "wins": 23
     },
     "last_10": {
-      "losses": 5,
-      "profit": -1.57,
+      "losses": 4,
+      "profit": 17.87,
       "pushes": 0,
-      "wins": 5
+      "wins": 6
     },
     "stake": 10.0
   }
