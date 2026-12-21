@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Patriots +10.5",
+      "confidence": "low",
+      "date": "2026-12-21",
+      "event": "New England Patriots at Kansas City Chiefs",
+      "odds": "-109",
+      "reasoning": "The total is only about 37, so the game should have few possessions and little scoring. That makes a double-digit spread harder to cover. Kansas City is still the better team, but Patrick Mahomes is playing through a hamstring strain and may be less mobile. The Chiefs are only 7-5-1 against the spread. The Patriots are down to backup Tommy DeVito, who is questionable with a chest/rib injury, plus rookie Behren Morton on standby. They also lack Drake Maye and TreVeyon Henderson. The market has already moved a lot on the Under, which is why I'm taking the points. Laying 10.5 at Arrowhead is a thin edge, so treat this as a small-stakes, low-confidence play.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NFL",
+      "start_time": "8:15 PM ET"
+    },
+    {
       "bet": "Lions +4.5",
       "confidence": "low",
       "date": "2026-12-20",
       "event": "Detroit Lions at Minnesota Vikings",
+      "final_score": "Lions 27, Vikings 24",
       "odds": "-110",
       "reasoning": "Both teams are 10-3 and play in the same division. Minnesota is about a 66% moneyline favorite (-196), which looks a bit high for an even-record matchup, and +4.5 gives a cushion over a field goal. Detroit has real problems: right tackle Blake Miller and RBs Sione Vaki and Isiah Pacheco are out, and seven players in all are ruled out. Offsetting that, Jahmyr Gibbs is expected back from his ankle injury, and Minnesota's only injury concern is TE T.J. Hockenson. The +4.5 price is only at BetRivers, and other books show about +3.5, so shop around. The edge is small and uncertain, and the line could move before kickoff.",
-      "result": "pending",
+      "result": "win",
       "sources": [],
       "sport": "NFL",
       "start_time": "8:20 PM ET"
@@ -30,7 +43,7 @@
       "confidence": "low",
       "date": "2026-12-18",
       "event": "New York Knicks at Washington Wizards",
-      "final_score": "Not verified: web search failed (tool error), so the final score could not be retrieved",
+      "final_score": "unavailable",
       "odds": "-105",
       "reasoning": "The Wizards are 9-18, but this line looks a little high for a Knicks team that is 5-9 against the spread on the road and 11-15 against the spread overall. New York is also missing Jordan Clarkson and Miles McBride, so its guard depth is thin. Washington has covered 4 of its last 6, and several books list the number at +7.5, so shop for the best line. This is a small edge, not a strong one. Washington is missing Vukcevic and Champagnie, and Ayton's status is uncertain, so the Knicks could still win comfortably.",
       "result": "pending",
@@ -731,13 +744,13 @@
   "record": {
     "all_time": {
       "losses": 30,
-      "profit": -85.41,
+      "profit": -76.32,
       "pushes": 1,
-      "wins": 23
+      "wins": 24
     },
     "last_10": {
       "losses": 4,
-      "profit": 17.87,
+      "profit": 15.16,
       "pushes": 0,
       "wins": 6
     },
