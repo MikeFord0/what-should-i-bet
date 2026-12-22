@@ -1,13 +1,26 @@
 {
   "picks": [
     {
+      "bet": "Mavericks +3.5",
+      "confidence": "low",
+      "date": "2026-12-22",
+      "event": "Dallas Mavericks at Golden State Warriors",
+      "odds": "-110",
+      "reasoning": "Golden State's injury report is long. Curry (elbow), Draymond Green, Horford, Melton and Payton are all questionable. The Warriors also play in Los Angeles tomorrow night, so a rest day or limited minutes for veterans is plausible. Dallas is without Kyrie Irving and P.J. Washington, but Cooper Flagg is on a scoring tear, including a 48-point game on Dec. 19. About 90% of the money at the cited betting-splits site was on Dallas +3.5. Getting the points with a banged-up home favorite looks like modest value, but it depends on Curry's status and the Mavericks' own injuries. The -110 price is the standard juice, and I didn't find a posted price for this exact line.",
+      "result": "pending",
+      "sources": [],
+      "sport": "NBA",
+      "start_time": "10:30 PM ET (7:30 PM PT)"
+    },
+    {
       "bet": "Patriots +10.5",
       "confidence": "low",
       "date": "2026-12-21",
       "event": "New England Patriots at Kansas City Chiefs",
+      "final_score": "Patriots 23, Chiefs 20",
       "odds": "-109",
       "reasoning": "The total is only about 37, so the game should have few possessions and little scoring. That makes a double-digit spread harder to cover. Kansas City is still the better team, but Patrick Mahomes is playing through a hamstring strain and may be less mobile. The Chiefs are only 7-5-1 against the spread. The Patriots are down to backup Tommy DeVito, who is questionable with a chest/rib injury, plus rookie Behren Morton on standby. They also lack Drake Maye and TreVeyon Henderson. The market has already moved a lot on the Under, which is why I'm taking the points. Laying 10.5 at Arrowhead is a thin edge, so treat this as a small-stakes, low-confidence play.",
-      "result": "pending",
+      "result": "win",
       "sources": [],
       "sport": "NFL",
       "start_time": "8:15 PM ET"
@@ -43,10 +56,10 @@
       "confidence": "low",
       "date": "2026-12-18",
       "event": "New York Knicks at Washington Wizards",
-      "final_score": "unavailable",
+      "final_score": "Wizards 108, Knicks 105",
       "odds": "-105",
       "reasoning": "The Wizards are 9-18, but this line looks a little high for a Knicks team that is 5-9 against the spread on the road and 11-15 against the spread overall. New York is also missing Jordan Clarkson and Miles McBride, so its guard depth is thin. Washington has covered 4 of its last 6, and several books list the number at +7.5, so shop for the best line. This is a small edge, not a strong one. Washington is missing Vukcevic and Champagnie, and Ayton's status is uncertain, so the Knicks could still win comfortably.",
-      "result": "pending",
+      "result": "win",
       "sources": [],
       "sport": "NBA",
       "start_time": "7:00 PM ET"
@@ -744,13 +757,13 @@
   "record": {
     "all_time": {
       "losses": 30,
-      "profit": -76.32,
+      "profit": -57.62,
       "pushes": 1,
-      "wins": 24
+      "wins": 26
     },
     "last_10": {
       "losses": 4,
-      "profit": 15.16,
+      "profit": 15.4,
       "pushes": 0,
       "wins": 6
     },
